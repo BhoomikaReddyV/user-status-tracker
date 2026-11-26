@@ -1,0 +1,2 @@
+# Standard library only (Python 3.10+): sqlite3, csv, json, statistics, datetime, pathlib, argparse, unittest.
+# No third-party packages are required to run the project.
